@@ -1,0 +1,1 @@
+Defeating enemies and completing quests will award experience. Gathering a certain amount of experience will allow you to level up, granting stat points and awarding  new abilities.
